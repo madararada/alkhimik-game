@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#191029"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Алхимик">
+<title>Алхимик · Путь Сантьяго</title><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world"></canvas>
+<section id="title">
+<div class="start">
+<div class="sunline"><i></i><svg viewBox="0 0 62 42" width="62" height="42" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M1 34H61M10 38H52M23 41H39M15 34a16 16 0 0 1 32 0 M31 0v13m-13-8 5 10M6 17l7 5M44 5l-5 10m17 2-7 5M28 7h6"/><path d="M20 34a11 11 0 0 1 22 0" fill="currentColor"/></svg><i></i></div>
+<canvas id="logo" role="img" aria-label="Алхимик"></canvas>
+<div class="sub">Путь Сантьяго</div>
+<div id="mainButtons"></div></div>
+<div id="tools"></div>
+</section>
+<section id="hud" hidden>
+<div id="task"></div><div id="top"></div>
+<div id="stick"><div id="knob"></div></div>
+<div id="actionset"></div><div id="hint"></div>
+</section>
+<div id="film" hidden></div>
+<div id="talk" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script src="story.js"></script><script src="world.js"></script><script src="puzzles.js"></script><script src="reading.js"></script><script src="moments.js"></script><script src="game.js"></script>
+</body></html>
